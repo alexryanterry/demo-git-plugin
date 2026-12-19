@@ -1,0 +1,111 @@
+{
+ "plugin": "demo-git",
+ "version": "1.0.0",
+ "summary": "Minimal git-pinned demo plugin (main)",
+ "secrets": [],
+ "commands": {
+  "ping": {
+   "act": "read",
+   "summary": "Return git demo version and source branch",
+   "input": {
+    "type": "object",
+    "properties": {}
+   },
+   "answer": {
+    "type": "object",
+    "properties": {
+     "ok": {
+      "type": "boolean"
+     },
+     "version": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "project": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "ok",
+     "version",
+     "source",
+     "project"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "views": {},
+ "paths": {
+  "/projects/{project}/plugins/demo-git/commands/ping": {
+   "post": {
+    "operationId": "demo-git.ping",
+    "summary": "Return git demo version and source branch",
+    "parameters": [
+     {
+      "name": "project",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "thread",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {}
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Return git demo version and source branch",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "ok": {
+           "type": "boolean"
+          },
+          "version": {
+           "type": "string"
+          },
+          "source": {
+           "type": "string"
+          },
+          "project": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "ok",
+          "version",
+          "source",
+          "project"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
