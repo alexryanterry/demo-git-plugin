@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-const VERSION = '1.0.0';
-const SOURCE = 'main';
+const VERSION = '1.1.0-feat';
+const SOURCE = 'feat/unmerged-branch';
 
 const spec = {
   plugin: 'demo-git',

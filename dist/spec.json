@@ -1,7 +1,7 @@
 {
  "plugin": "demo-git",
- "version": "1.0.0",
- "summary": "Minimal git-pinned demo plugin (main)",
+ "version": "1.1.0-feat",
+ "summary": "Minimal git-pinned demo plugin (feat/unmerged-branch)",
  "secrets": [],
  "commands": {
   "ping": {

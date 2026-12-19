@@ -7,7 +7,7 @@ if (req.command !== 'ping') {
 }
 process.stdout.write(JSON.stringify({
   ok: true,
-  version: "1.0.0",
-  source: "main",
+  version: "1.1.0-feat",
+  source: "feat/unmerged-branch",
   project: process.env.FAB_PROJECT || '',
 }) + '\n');
